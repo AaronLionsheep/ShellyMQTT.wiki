@@ -46,3 +46,15 @@ This mode separates the relays individually into channels `0` and `1`. Controls 
 
 ## Roller Mode
 This mode combines the relays into a single interface used to control the direction of a motor. The controls are seen as a single channel, channel `0`.
+
+### Subscribe:
+- `<TOPIC_ROOT>/input/<i>` will report the state of `SW<i>` as a `1` or `0`.
+- `<TOPIC_ROOT>/longpush/<i>` will report the state of a long-push of `SW<i>` as a `1` or `0`.
+- `<TOPIC_ROOT>/temperature` will report the internal device temperature in Celsius.
+- `<TOPIC_ROOT>/overtemperature` will report a `1` when the device has reached over-temperature and `0` under normal operation.
+- `<TOPIC_ROOT>/roller/0` will report the current state `open` or `close` (while moving) or `stop` when not moving.
+- `<TOPIC_ROOT>/roller/0/pos` will report the current position in percent.
+
+### Publish:
+- `<TOPIC_ROOT>/roller/0/command` accepts `open`, `close`, `stop`, or `rc`. Sending `rc` will perform the calibration.
+- `<TOPIC_ROOT>/roller/0/command/pos` accepts a number between 0 and 100 to set the target position in percent.
