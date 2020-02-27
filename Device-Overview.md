@@ -27,8 +27,22 @@ This is a Shelly 1 with the addition of more data being reported back. It is a s
 - `<TOPIC_ROOT>/relay/0/command` accepts `on`, `off`, and `toggle` to control the relay.
 
 # Shelly 2.5
-Test
+A Shelly 2.5 is a dual channel relay device. This has 2 internal relays that can be controlled with 2 different modes: `Relay` and `Roller`.
 
 ## Relay Mode
+This mode separates the relays individually into channels `0` and `1`. Controls are addressable by relay in this mode.
+
+### Subscribe:
+- `<TOPIC_ROOT>/input/<i>` will report the state of `SW<i>` as a `1` or `0`.
+- `<TOPIC_ROOT>/longpush/<i>` will report the state of a long-push of `SW<i>` as a `1` or `0`.
+- `<TOPIC_ROOT>/temperature` will report the internal device temperature in Celsius.
+- `<TOPIC_ROOT>/overtemperature` will report a `1` when the device has reached over-temperature and `0` under normal operation.
+- `<TOPIC_ROOT>/relay/<i>` will report the state of `Relay<i>` as `on`, `off`, or `overpower`.
+- `<TOPIC_ROOT>/relay/<i>/power` will report the instantaneous power consumption in watts.
+- `<TOPIC_ROOT>/relay/<i>/energy` will report the amount of energy consumed in watt-minutes. NOTE: This value will reset to `0` after a shutdown or reboot.
+
+### Publish:
+- `<TOPIC_ROOT>/relay/<i>/command` accepts `on`, `off`, or `toggle` to control `Relay<i>`.
 
 ## Roller Mode
+This mode combines the relays into a single interface used to control the direction of a motor. The controls are seen as a single channel, channel `0`.
