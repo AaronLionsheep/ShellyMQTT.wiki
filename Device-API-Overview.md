@@ -11,7 +11,7 @@ A single relay device that can be turned on or off.
 - `<TOPIC_ROOT>/relay/0/command` accepts `on`, `off`, and `toggle` to control the relay.
 
 # Shelly 1PM
-This is a Shelly 1 with the addition of more data being reported back. It is a single relay that also reports energy/power usage and internal temperatures.
+This is a [Shelly 1](#shelly-1) with the addition of more data being reported back. It is a single relay that also reports energy/power usage and internal temperatures.
 
 ### Subscribe:
 - `<TOPIC_ROOT>/relay/0` will report `on` and `off` to indicate the state of the relay.
