@@ -58,3 +58,19 @@ This mode combines the relays into a single interface used to control the direct
 ### Publish:
 - `<TOPIC_ROOT>/roller/0/command` accepts `open`, `close`, `stop`, or `rc`. Sending `rc` will perform the calibration.
 - `<TOPIC_ROOT>/roller/0/command/pos` accepts a number between 0 and 100 to set the target position in percent.
+
+# Shelly H&T
+This is a small sensor device that reports temperature and humidity.
+
+### Subscribe:
+- `<TOPIC_ROOT>/sensor/temperature` will report the temperature in the configured units.
+- `<TOPIC_ROOT>/sensor/humidity` will report the humidity in percent.
+- `<TOPIC_ROOT>/sensor/battery` will report the battery level in percent.
+
+# Shelly Flood
+A small sensor that reports temperature and detects if water is present.
+
+### Subscribe:
+- `<TOPIC_ROOT>/sensor/temperature` will report the temperature in the configured units.
+- `<TOPIC_ROOT>/sensor/flood` will report `true` when water is detected and `false` otherwise.
+- `<TOPIC_ROOT>/sensor/battery` will report the battery level in percent.
