@@ -74,3 +74,8 @@ A small sensor that reports temperature and detects if water is present.
 - `<TOPIC_ROOT>/sensor/temperature` will report the temperature in the configured units.
 - `<TOPIC_ROOT>/sensor/flood` will report `true` when water is detected and `false` otherwise.
 - `<TOPIC_ROOT>/sensor/battery` will report the battery level in percent.
+
+# Shelly Button
+
+
+# Shelly Duo
