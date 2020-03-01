@@ -49,3 +49,7 @@ _In the Device Configuration Window_
 7. Remaining settings are model-specific, so visit the [Shelly Model Settings](https://github.com/HackintoshMan/ShellyMQTT/wiki/Shelly-Model-Settings) page for details about the settings for your specific model.
 
 (**1**) A special case is the Shelly 2.5 as a single physical device is represented as 2 devices in Indigo. This device is basically two Shelly 1PM's in a single enclosure. The Indigo Shelly 2.5 device allows you to select channel 0 or 1 to control, so you could create two separate devices for channel 0 and channel 1. These devices would share the same trigger and message type.
+
+An example of a created device:
+
+![Screen Shot 2020-03-01 at 1 53 50 PM](https://user-images.githubusercontent.com/3443748/75631815-19099f00-5bc4-11ea-8478-a5f94cd26c0f.png)
