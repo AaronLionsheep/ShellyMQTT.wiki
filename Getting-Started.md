@@ -46,7 +46,7 @@ Identify which Shelly device you have. Check the Supported Devices page to make 
 
 _In the Device Configuration Window_
 
-4. Select the appropriate Broker device that you created earlier (She broker that your Shelly is connected to)
+4. Select the appropriate Broker device that you created earlier (The broker that your Shelly is connected to)
 5. Enter the "MQTT Topic Root" as discovered for your device. _See [Create a Trigger](#create-a-trigger) for an example of this._
 6. Enter the message type that this shelly will respond to. This corresponds to the message type of the trigger. If you decide to make a trigger for each device, then the message type would be unique(**1**) across indigo devices. 
 7. Remaining settings are model-specific, so visit the [Shelly Model Settings](https://github.com/HackintoshMan/ShellyMQTT/wiki/Shelly-Model-Settings) page for details about the settings for your specific model.
