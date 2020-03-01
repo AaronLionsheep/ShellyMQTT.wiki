@@ -20,7 +20,7 @@ For this device you can see that `shellies/shellyswitch25-76D77A` is the "root" 
 
 The trigger we will create:
 
-![Screen Shot 2020-03-01 at 1 49 43 PM](https://user-images.githubusercontent.com/3443748/75631782-a8fb1900-5bc3-11ea-90c6-c8951312bcdc.png)
+![Screen Shot 2020-03-01 at 1 55 51 PM](https://user-images.githubusercontent.com/3443748/75631851-684fcf80-5bc4-11ea-8e79-f6fe32079247.png)
 
 1. In Indigo, create a new Trigger of type "MQTT Connector Event".
 2. This guide will assume the default MQTT structure of Shelly devices (`shellies/<model>-<deviceid>/.....`) and a single trigger will handle messages coming in from **any** Shelly device. To do this, trigger on the event "Topic Component Match".
@@ -52,4 +52,4 @@ _In the Device Configuration Window_
 
 An example of a created device:
 
-![Screen Shot 2020-03-01 at 1 53 50 PM](https://user-images.githubusercontent.com/3443748/75631815-19099f00-5bc4-11ea-8478-a5f94cd26c0f.png)
+![Screen Shot 2020-03-01 at 1 56 54 PM](https://user-images.githubusercontent.com/3443748/75631860-86b5cb00-5bc4-11ea-8747-091d12160652.png)
