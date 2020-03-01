@@ -16,7 +16,7 @@ ex:
 * `shellies/shellyswitch25-76D77A`/relay/0/energy
 * ...
 
-For this device you can see that `shellies/shellyswitch25-76D77A` is the "root" of all MQTT topics. This is what is used to identify each Shelly device since these _should_ be unique. Since a Shelly publishes to many topics, the plugin manages which topics need to be subscribed to. However, a trigger still needs to be created to queue these messages as they come in.
+For this device you can see that `shellies/shellyswitch25-76D77A` is the "root" of all MQTT topics for this specific device. This is what is used to identify each Shelly device since these _should_ be unique. Since a Shelly publishes to many topics, the plugin manages which topics need to be subscribed to. However, a trigger still needs to be created to queue these messages as they come in.
 
 The trigger we will create:
 
