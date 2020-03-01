@@ -1,0 +1,34 @@
+This serves as a quick way to get a Shelly device added into Indigo. This assumes that you already have the Shelly device setup and connected to an MQTT broker.
+
+# Setup the MQTT Broker Device
+This plugin requires [FlyingDiver's MQTT-Connector](http://www.indigodomo.com/pluginstore/211/) plugin. Ensure that this is already installed. If you already have broker device, then this can be reused.
+
+Create a new "MQTT Connector" device with the proper connection settings. This device will handle the communication between the (Indigo) Shelly devices and your MQTT Broker.
+
+# Create a Trigger
+Shelly devices use MQTT topics generously. Different pieces of data are published to multiple topics instead of a single JSON payload on a single topic. This makes it difficult for the Shims plugin to gather the correct data.
+
+A Shelly device, by default, has a static portion of all topics that are used.
+ex:
+* `shellies/shellyswitch25-76D77A`/command
+* `shellies/shellyswitch25-76D77A`/relay/0
+* `shellies/shellyswitch25-76D77A`/relay/0/command
+* `shellies/shellyswitch25-76D77A`/relay/0/energy
+* ...
+
+For this device you can see that `shellies/shellyswitch25-76D77A` is the "root" of all MQTT topics. This is what is used to identify each Shelly device since these _should_ be unique. Since a Shelly publishes to many topics, the plugin manages which topics need to be subscribed to. However, a trigger still needs to be created to queue these messages as they come in.
+
+1. In Indigo, create a new Trigger of type "MQTT Connector Event".
+2. This guide will assume the default MQTT structure of Shelly devices (`shellies/<model>-<deviceid>/.....`) and a single trigger will handle messages coming in from **any** Shelly device. To do this, trigger on the event "Topic Component Match".
+3. Select the correct Broker device that the Shelly devices are connected to.
+4. For the first match part, choose "Match" from the Match Types and type "shellies" into the Match String. (Don't forget to click "Add Match")
+5. Since we want **any** Shelly device, we will now match on anything. Choose "Any (wildcard)" from the Match Types and then click "Add Match".
+
+The "Topic Strings for Match" area should show
+```
+Match: shellies
+Any:
+```
+
+Make sure that "Queue Message" is checked in order for this trigger to queue the incoming MQTT messages for the plugin to process. The "Message Type" also needs to be filled out, but the value is not important at the moment (other than it must be unique within your system as to not conflict with other message types you may have already setup). For this example, a message type of "shellies" would be appropriate.
+
