@@ -30,9 +30,23 @@ Match: shellies
 Any:
 ```
 
-Make sure that "Queue Message" is checked in order for this trigger to queue the incoming MQTT messages for the plugin to process. The message type is important, but this can be easy. Depending on your trigger setup, you may want to have a message type for each individual device. (Indigo devices will specify a message type that they can consume). If you have 10 Shelly devices all publishing to `shellies/....` with the trigger described above (matching on `shellies/<ANY>`), then you could create a "global" message type of "shellies". This could be a lot of unnecessary communication since sending an "ON" command to a single shelly device would also be consumed (but not acted on) by EVERY other Indigo Shelly device. This could cause problems with larger amount of shellies, so depending on your setup you may need to make triggers match with more granularity and have multiple message types.
+7. Make sure that "Queue Message" is checked in order for this trigger to queue the incoming MQTT messages for the plugin to process.
+8. The message type is important, but this can be easy. Depending on your trigger setup, you may want to have a message type for each individual device. (Indigo devices will specify a message type that they can consume). If you have 10 Shelly devices all publishing to `shellies/....` with the trigger described above (matching on `shellies/<ANY>`), then you could create a "global" message type of "shellies". This could be a lot of unnecessary communication since sending an "ON" command to a single shelly device would also be consumed (but not acted on) by EVERY other Indigo Shelly device. This could cause problems with larger amount of shellies, so depending on your setup you may need to make triggers match with more granularity and have multiple message types.
 
 For the sake of demonstration, the message type of "shelly" would be appropriate.
 
-Note: Anytime a message comes in from a device, Indigo will say that this trigger has been executed. This doesn't seem bad, but a simple status request might get 3-5 separate messages back for a single device. This can make the logs look "ugly", so I recommend that "Hide trigger executions in Event Log" is checked in the "Edit Trigger" window.
+_Note: Anytime a message comes in from a device, Indigo will say that this trigger has been executed. This doesn't seem bad, but a simple status request might get 3-5 separate messages back for a single device. This can make the logs look "ugly", so I recommend that "Hide trigger executions in Event Log" is checked in the "Edit Trigger" window._
 
+# Adding a Device
+Identify which Shelly device you have. Check the Supported Devices page to make sure your device is compatible.
+
+1. Create a new device in Indigo.
+2. For "Type" choose "ShellyMQTT".
+3. Choose the appropriate Model from the Models list.
+_In the Device Configuration Window_
+4. Select the appropriate Broker device that you created earlier (She broker that your Shelly is connected to)
+5. Enter the "MQTT Topic Root" as discovered for your device. _See [Create a Trigger](#create-a-trigger) for an example of this._
+6. Enter the message type that this shelly will respond to. This corresponds to the message type of the trigger. If you decide to make a trigger for each device, then the message type would be unique(1) across indigo devices. 
+
+
+(1) A special case is the Shelly 2.5 as a single physical device is represented as 2 devices in Indigo. This device is basically two Shelly 1PM's in a single enclosure. The Indigo Shelly 2.5 device allows you to select channel 0 or 1 to control, so you could create two separate devices for channel 0 and channel 1. These devices would share the same trigger and message type.
