@@ -30,5 +30,9 @@ Match: shellies
 Any:
 ```
 
-Make sure that "Queue Message" is checked in order for this trigger to queue the incoming MQTT messages for the plugin to process. The "Message Type" also needs to be filled out, but the value is not important at the moment (other than it must be unique within your system as to not conflict with other message types you may have already setup). For this example, a message type of "shellies" would be appropriate.
+Make sure that "Queue Message" is checked in order for this trigger to queue the incoming MQTT messages for the plugin to process. The message type is important, but this can be easy. Depending on your trigger setup, you may want to have a message type for each individual device. (Indigo devices will specify a message type that they can consume). If you have 10 Shelly devices all publishing to `shellies/....` with the trigger described above (matching on `shellies/<ANY>`), then you could create a "global" message type of "shellies". This could be a lot of unnecessary communication since sending an "ON" command to a single shelly device would also be consumed (but not acted on) by EVERY other Indigo Shelly device. This could cause problems with larger amount of shellies, so depending on your setup you may need to make triggers match with more granularity and have multiple message types.
+
+For the sake of demonstration, the message type of "shelly" would be appropriate.
+
+Note: Anytime a message comes in from a device, Indigo will say that this trigger has been executed. This doesn't seem bad, but a simple status request might get 3-5 separate messages back for a single device. This can make the logs look "ugly", so I recommend that "Hide trigger executions in Event Log" is checked in the "Edit Trigger" window.
 
