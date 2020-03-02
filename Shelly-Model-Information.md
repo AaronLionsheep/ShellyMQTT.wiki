@@ -1,13 +1,20 @@
 # Shelly 1
+The Shelly 1 is a simple on/off relay device. There are no special functions besides the capability of the on/off relay.
 
 # Shelly 1PM
+The Shelly 1PM is an upgraded Shelly 1. This is based on the Shelly 1, but adds power reporting, energy consumption, and internal temperature monitoring.
 
 # Shelly 2.5 (Relay)
+The Shelly 2.5 can be equated to two Shelly 1PM's in a single enclosure. This has two controllable relays with separate power reporting and energy consumption on each "Channel". Shelly MQTT exposes half of this device as a single device in Indigo.
 
-# Shelly Dimmer
+Making a new device will require you to specify which Channel you are using. The internal temperature will be shared between both Indigo devices.
+
+# Shelly Dimmer/SL
 
 # Shelly Door/Window
 
 # Shelly H&T
+The Shelly H&T is a battery-operated humidity and temperature sensor. The device configuration allows you to convert temperature to different units as well as provide custom adjustments to both sensor values. This allows you to correct inaccurate sensors. The battery level of this device is reported and displayed nicely in the Indigo UI. This device will go into sleep mode when data does not need to be sent back, so data will be updated at a lower frequency.
 
 # Shelly Flood
+The Shelly Flood is a battery-operated water detection device with a temperature sensor. This temperature sensor  value can be configured to display different units and can also be manually adjusted. The battery level of this device is reported and displayed nicely in the Indigo UI. This device will go into sleep mode when data does not need to be sent back, so data will be updated at a lower frequency.
