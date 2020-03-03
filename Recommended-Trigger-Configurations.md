@@ -24,6 +24,8 @@ All devices would still publish their announce messages to `shellies/announce`.
 
 You would need to setup 5 different triggers. Each trigger would trigger on the above topics and would queue the messages using different message types. Each message type would correspond to the different zones. The Indigo devices would be configured to use the shared announce message type, but use their "zoned" message types.
 
+This will reduce the traffic that the Indigo devices must individually process because there will be a lesser volume of messages in that zone.
+
 # Individual Triggers for Each Device
 This is less than ideal because this requires that you create a new trigger for each new device you add. If this is the desired option, then you ARE able to have a single trigger that will queue the "announce" messages. Each Indigo Shelly device requires that you provide a message type, but also allows you to specify a different message type for receiving announce messages.
 
