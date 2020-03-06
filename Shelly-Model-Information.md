@@ -18,6 +18,8 @@ Making a new device will require you to specify which Channel you are using. The
 # Shelly Dimmer/SL
 [Product Page](https://shelly.cloud/wifi-smart-home-automation-shelly-dimmer/)
 
+The Shelly Dimmer/SL is similar to a Shelly 1PM in that it reports power and energy usage, and internal temperature. However, it allows for dimmable control of the load. 
+
 # Shelly Door/Window
 [Product Page](https://shelly.cloud/wifi-smart-home-automation-door-window-sensor/)
 
