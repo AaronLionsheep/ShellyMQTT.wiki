@@ -8,7 +8,7 @@ You will configure the trigger to listen for any messages that are on the `shell
 ## Creating the Trigger
 
 # Triggers for Subcategories
-This requires a configuration change from within the Shelly interface (via the web interface or mobile app). Instead of having all devices on `shellies/<their_uniqueu_identifier>`, you could modify this to categorize devices into smaller groups.
+This requires a configuration change from within the Shelly interface (via the web interface or mobile app). Instead of having all devices on `shellies/<their_unique_identifier>`, you could modify this to categorize devices into smaller groups.
 
 ## Scenario 1
 You have multiple Shelly devices in different rooms in a house. There are 5 devices in the Living Room, 4 devices in the Master Bedroom, 2 devices in the Laundry Room, and 8 that control outdoor devices.
