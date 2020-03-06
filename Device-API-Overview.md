@@ -21,7 +21,7 @@ This is a [Shelly 1](#shelly-1) with the addition of more data being reported ba
 - `<TOPIC_ROOT>/relay/0/energy` will report the energy in watt-minutes. **NOTE**: This value will reset to 0 after a shutdown or reboot.
 - `<TOPIC_ROOT>/temperature` will report the internal temperature in Celsius.
 - `<TOPIC_ROOT>/temperature_f` will report the internal device temperature in Fahrenheit.
-- `<TOPIC_ROOT>/overtemperature` will report `1` when the drive has overheated and `0` under normal operation.
+- `<TOPIC_ROOT>/overtemperature` will report `1` when the device has overheated and `0` under normal operation.
 
 ### Publish:
 - `<TOPIC_ROOT>/relay/0/command` accepts `on`, `off`, and `toggle` to control the relay.
@@ -59,6 +59,21 @@ This mode combines the relays into a single interface used to control the direct
 - `<TOPIC_ROOT>/roller/0/command` accepts `open`, `close`, `stop`, or `rc`. Sending `rc` will perform the calibration.
 - `<TOPIC_ROOT>/roller/0/command/pos` accepts a number between 0 and 100 to set the target position in percent.
 
+# Shelly Dimmer
+This is a [Shelly 1PM](#shelly-1pm) with the capability of dimming the connected load.
+
+### Subscribe:
+- `<TOPIC_ROOT>/light/0/status` will report the status of the device that includes the current brightness.
+- `<TOPIC_ROOT>/light/0/power` will report instantaneous power in watts.
+- `<TOPIC_ROOT>/light/0/energy` will report the energy in watt-minutes. **NOTE**: This value will reset to 0 after a shutdown or reboot.
+- `<TOPIC_ROOT>/temperature` will report the internal temperature in Celsius.
+- `<TOPIC_ROOT>/temperature_f` will report the internal device temperature in Fahrenheit.
+- `<TOPIC_ROOT>/overtemperature` will report `1` when the device has overheated and `0` under normal operation.
+- `<TOPIC_ROOT>/overload` will report `1` when the device has been overloaded and `0` under normal operation.
+
+### Publish:
+- `<TOPIC_ROOT>/light/0/set` accepts a json payload of the form `{"turn" "on/off", "brightness": [0-100]}` to control the load.
+
 # Shelly H&T
 This is a small sensor device that reports temperature and humidity.
 
@@ -75,7 +90,10 @@ A small sensor that reports temperature and detects if water is present.
 - `<TOPIC_ROOT>/sensor/flood` will report `true` when water is detected and `false` otherwise.
 - `<TOPIC_ROOT>/sensor/battery` will report the battery level in percent.
 
-# Shelly Dimmer
+# Shelly Door/Window
+A small sensor that reports lux and detects if a contact is open or closed.
 
-
-# Shelly Duo
+### Subscribe:
+- `<TOPIC_ROOT>/sensor/lux` will report the detected lux value.
+- `<TOPIC_ROOT>/sensor/state` will report `opened` when the contact is broken and `closed` when the contacted.
+- `<TOPIC_ROOT>/sensor/battery` will report the battery level in percent.
