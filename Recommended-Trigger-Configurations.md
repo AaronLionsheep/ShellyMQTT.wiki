@@ -1,4 +1,4 @@
-Depending on the number of Shelly devices, you may want to optimize your triggers.
+Depending on the number of Shelly devices, you may want to optimize your triggers. At the moment, this number is unknown.
 
 # A Single Trigger for Every Device
 Assuming the default Shelly configuration (devices connect to `shellies/<their_unique_identifier>`), a single trigger can handle your entire Shelly ecosystem. (This assumes they are all on the same Broker)
