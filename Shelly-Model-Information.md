@@ -54,8 +54,14 @@ The Shelly H&T is a battery-operated humidity and temperature sensor. The device
 The Shelly Flood is a battery-operated water detection device with a temperature sensor. This temperature sensor  value can be configured to display different units and can also be manually adjusted. The battery level of this device is reported and displayed nicely in the Indigo UI. This device will go into sleep mode when data does not need to be sent back, so data will be updated at a lower frequency.
 
 # Shelly DS1820 Add-on
+[Product Page](https://shopusa.shelly.cloud/temperature-sensor-addon-for-shelly-1-1pm-wifi-smart-home-automation-1#334)
+
+The DS1820 add-on is a "hat" that plugs into a Shelly 1 or Shelly 1PM and provides up to 3 temperature tensors.
 
 # Shelly DHT22 Add-on
+[Product Page]()
+
+The DHT22 add-on is a temperature and humidity add-on sensor for the Shelly 1 or Shelly 1PM.
 
 # Shelly Bulb
 
