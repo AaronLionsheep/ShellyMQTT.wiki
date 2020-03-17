@@ -1,3 +1,19 @@
+# Supported Devices
+* [Shelly 1](#shelly-1)
+* [Shelly 1PM](#shelly-1pm)
+* [Shelly 2.5](#shelly-25-relay)
+* [Shelly Dimmer/SL](#shelly-dimmersl)
+* [Shelly Door/Window](#shelly-doorwindow)
+* [Shelly H&T](#shelly-ht)
+* [Shelly Flood](#shelly-flood)
+* [Shelly Bulb](#shelly-bulb)
+* [Shelly Bulb Vintage](#shelly-bulb-vintage)
+* [Shelly Bulb Duo](#shelly-bulb-duo)
+* [Shelly EM](#shelly-em)
+* [Shelly 3EM](#shelly-3em)
+
+***
+
 # Shelly 1
 [Product Page](https://shelly.cloud/shelly1-open-source/)
 
@@ -34,3 +50,13 @@ The Shelly H&T is a battery-operated humidity and temperature sensor. The device
 [Product Page](https://shelly.cloud/shelly-flood-and-temperature-sensor-wifi-smart-home-automation/)
 
 The Shelly Flood is a battery-operated water detection device with a temperature sensor. This temperature sensor  value can be configured to display different units and can also be manually adjusted. The battery level of this device is reported and displayed nicely in the Indigo UI. This device will go into sleep mode when data does not need to be sent back, so data will be updated at a lower frequency.
+
+# Shelly Bulb
+
+# Shelly Bulb Vintage
+
+# Shelly Bulb Duo
+
+# Shelly EM
+
+# Shelly 3EM
