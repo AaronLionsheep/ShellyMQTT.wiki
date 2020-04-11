@@ -13,8 +13,8 @@
 * [Shelly Bulb Duo](#shelly-bulb-duo)
 * [Shelly EM](#shelly-em)
 * [Shelly 3EM](#shelly-3em)
-* [Shelly 4Pro](#shelly-4pro)
-* [Shelly RGBW2](#shelly-rgbw2)
+* [Shelly 4Pro](#shelly-4pro) (Coming soon!)
+* [Shelly RGBW2](#shelly-rgbw2) (Coming soon!)
 
 ***
 
