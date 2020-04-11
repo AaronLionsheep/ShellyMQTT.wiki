@@ -13,6 +13,8 @@
 * [Shelly Bulb Duo](#shelly-bulb-duo)
 * [Shelly EM](#shelly-em)
 * [Shelly 3EM](#shelly-3em)
+* [Shelly 4Pro](#shelly-4pro)
+* [Shelly RGBW2](#shelly-rgbw2)
 
 ***
 
@@ -64,11 +66,36 @@ The DS1820 add-on is a "hat" that plugs into a Shelly 1 or Shelly 1PM and provid
 The DHT22 add-on is a temperature and humidity add-on sensor for the Shelly 1 or Shelly 1PM.
 
 # Shelly Bulb
+[Product Page](https://shopusa.shelly.cloud/shelly-bulb-wifi-smart-home-automation-1#180)
+
+The Shelly Bulb is an RGBW light bulb with a Shelly controller integrated into it. There is no power or energy monitoring at the moment.
 
 # Shelly Bulb Vintage
+[Product Page](https://shopusa.shelly.cloud/shelly-vintage-a19-wifi-smart-home-automation#328)
+
+The Shelly Vintage is a classic-style lightbulb that has dimming capabilities. This device supports power and energy monitoring.
 
 # Shelly Bulb Duo
+[Product Page](https://shopusa.shelly.cloud/shelly-duo-wifi-smart-home-automation-1#326)
+
+The Shelly Duo is a smaller lightbulb with dimming control and temperature control.
 
 # Shelly EM
+[Product Page](https://shopusa.shelly.cloud/shelly-em-50a-clamp-wifi-smart-home-automation#202)
+
+The Shelly EM is a device designed for energy monitoring. It has two current monitoring clamps and can measure energy, energy returned, power, reactive power, and voltage. 
 
 # Shelly 3EM
+[Product Page](https://shop.shelly.cloud/shelly-3em-wifi-smart-home-automation)
+
+The Shelly 3EM is very similar to the Shelly EM except that it has the capability of monitoring 3-phase power and the power factor.
+
+# Shelly 4Pro
+[Product Page](https://shop.shelly.cloud/shelly-4pro-wifi-smart-home-automation#67)
+
+The Shelly 4Pro is a din-mountable device that can control 4 high-power relays. This is basically 4 Shelly 1PM's in a single device. It has energy and power monitoring on each channel and each channel has separated inputs and outputs.
+
+# Shelly RGBW2
+[Product Page](https://shopusa.shelly.cloud/shelly-rgbw2-wifi-smart-home-automation-1#220)
+
+The Shelly RGBW2 is a small device the can power a 12 or 24 volt LED strip. This has power monitoring, but not energy monitoring.
