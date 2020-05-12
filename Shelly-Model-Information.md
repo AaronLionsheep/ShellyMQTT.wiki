@@ -8,6 +8,7 @@
 * [Shelly Flood](#shelly-flood)
 * [Shelly DS1820 Add-on](#shelly-ds1820-add-on)
 * [Shelly DHT22 Add-on](#shelly-dht22-add-on)
+* [Shelly Detached Switch Add-on](#shelly-detached-switch-add-on)
 * [Shelly Bulb](#shelly-bulb)
 * [Shelly Bulb Vintage](#shelly-bulb-vintage)
 * [Shelly Bulb Duo](#shelly-bulb-duo)
@@ -92,10 +93,24 @@ The Shelly Flood is a battery-operated water detection device with a temperature
 
 The DS1820 add-on is a "hat" that plugs into a Shelly 1 or Shelly 1PM and provides up to 3 temperature tensors.
 
+***
+
 # Shelly DHT22 Add-on
 [Product Page]()
 
 The DHT22 add-on is a temperature and humidity add-on sensor for the Shelly 1 or Shelly 1PM.
+
+***
+
+# Shelly Detached Switch Add-on
+
+This is a virtual device created by the plugin that allows you to have an individual device for the switch input of a supported Shelly device. The switch input can be put into a "detached" state where the switch does not control the relay automatically. This mode can be used to gain an input device and this input can be represented as an individual device within Indigo. The "Detached Switch" device can be added to the following devices:
+
+* Shelly 1
+* Shelly 1PM
+* Shelly 2.5
+* Shelly 4 Pro
+* Shelly Dimmer/SL
 
 ***
 
