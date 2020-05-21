@@ -39,7 +39,7 @@ For this device you can see that `shellies/shellyswitch25-76D77A` is the "root" 
 
 For the sake of demonstration, the message type of "shelly" would be appropriate.
 
-Note: Anytime a message comes in from a device, Indigo will say that this trigger has been executed. This doesn't seem bad, but a simple status request might get 3-5 separate messages back for a single device. This can make the logs look "ugly", so I recommend that "Hide trigger executions in Event Log" is checked in the "Edit Trigger" window.
+**Note:** Anytime a message comes in from a device, Indigo will say that this trigger has been executed. This doesn't seem bad, but a simple status request might get 3-5 separate messages back for a single device. This can make the logs look "ugly", so I recommend that "Hide trigger executions in Event Log" is checked in the "Edit Trigger" window.
 
 ## Adding a Device
 Identify which Shelly device you have. Check the Supported Devices page to make sure your device is compatible.
@@ -52,13 +52,15 @@ Identify which Shelly device you have. Check the Supported Devices page to make 
 
 _In the Device Configuration Window_
 
-4. Select the appropriate Broker device that you created earlier (The broker that your Shelly is connected to)
+4. Click the "Discovered Devices" dropdown to see if your new device has already been discovered by the plugin. Selecting a device in this list will populate data for the Broker device and MQTT Topic Root that is outline in steps 5 and 6. Steps 5 and 6 can be skipped after selecting a device from this list.
 
-5. Enter the "MQTT Topic Root" as discovered for your device. _See [Create a Trigger](#create-a-trigger) for an example of this._
+5. Select the appropriate Broker device that you created earlier (The broker that your Shelly is connected to)
 
-6. Enter the message type that this shelly will respond to. This corresponds to the message type of the trigger. If you decide to make a trigger for each device, then the message type would be unique(*) across indigo devices. 
+6. Enter the "MQTT Topic Root" as discovered for your device. _See [Create a Trigger](#create-a-trigger) for an example of this._
 
-7. Remaining settings are model-specific, so visit the [Shelly Model Information](https://github.com/HackintoshMan/ShellyMQTT/wiki/Shelly-Model-Information) page for details about the settings for your specific model.
+7. Enter the message type that this shelly will respond to. This corresponds to the message type of the trigger. If you decide to make a trigger for each device, then the message type would be unique(*) across indigo devices. 
+
+8. Remaining settings are model-specific, so visit the [Shelly Model Information](https://github.com/HackintoshMan/ShellyMQTT/wiki/Shelly-Model-Information) page for details about the settings for your specific model.
 
 (*) A special case is the Shelly 2.5 as a single physical device is represented as 2 devices in Indigo. This device is basically two Shelly 1PM's in a single enclosure. The Indigo Shelly 2.5 device allows you to select channel 0 or 1 to control, so you could create two separate devices for channel 0 and channel 1. These devices would share the same trigger and message type.
 
