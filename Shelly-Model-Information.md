@@ -15,7 +15,7 @@
 * [Shelly Bulb Duo](#shelly-bulb-duo)
 * [Shelly EM](#shelly-em)
 * [Shelly 3EM](#shelly-3em) (Needs physical validation)
-* [Shelly RGBW2](#shelly-rgbw2) (Needs physical validation)
+* [Shelly RGBW2](#shelly-rgbw2)
 * [Shelly Plug](#shelly-plug) (Needs physical validation)
 * [Shelly PlugS](#shelly-plugs) (Needs physical validation)
 
