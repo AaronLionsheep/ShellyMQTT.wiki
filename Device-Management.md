@@ -1,3 +1,3 @@
-# Getting a Summary of your Shelly Devices
+## Getting a Summary of your Shelly Devices
 
-# Updating Devices
+## Updating Devices
