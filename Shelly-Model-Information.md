@@ -5,7 +5,7 @@
 * [Shelly 4Pro](#shelly-4pro) (Needs physical validation)
 * [Shelly Dimmer/SL](#shelly-dimmersl)
 * [Shelly Door/Window](#shelly-doorwindow)
-* [Shelly Door/Window 2](#shelly-doorwindow-2)
+* [Shelly Door/Window 2](#shelly-doorwindow-2) (Pending Support)
 * [Shelly H&T](#shelly-ht)
 * [Shelly Flood](#shelly-flood)
 * [Shelly DS1820 Add-on](#shelly-ds1820-add-on)
