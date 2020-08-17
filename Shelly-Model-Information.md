@@ -5,8 +5,9 @@
 * [Shelly 4Pro](#shelly-4pro) (Needs physical validation)
 * [Shelly Dimmer/SL](#shelly-dimmersl)
 * [Shelly Door/Window](#shelly-doorwindow)
+* [Shelly Door/Window 2](#shelly-doorwindow-2)
 * [Shelly H&T](#shelly-ht)
-* [Shelly Flood](#shelly-flood) (Needs physical validation)
+* [Shelly Flood](#shelly-flood)
 * [Shelly DS1820 Add-on](#shelly-ds1820-add-on)
 * [Shelly DHT22 Add-on](#shelly-dht22-add-on)
 * [Shelly Detached Switch Add-on](#shelly-detached-switch-add-on)
@@ -16,8 +17,8 @@
 * [Shelly EM](#shelly-em)
 * [Shelly 3EM](#shelly-3em) (Needs physical validation)
 * [Shelly RGBW2](#shelly-rgbw2)
-* [Shelly Plug](#shelly-plug) (Needs physical validation)
-* [Shelly PlugS](#shelly-plugs) (Needs physical validation)
+* [Shelly Plug](#shelly-plug)
+* [Shelly PlugS](#shelly-plugs)
 
 ***
 
@@ -65,6 +66,15 @@ The Shelly Dimmer/SL is similar to a Shelly 1PM in that it reports power and ene
 ![](https://shop-cdn-1.shelly.cloud/image/cache/catalog/shelly_door_window/s_door_x1-500x500.jpg)
 
 The Shelly Door/Window is a small device whose main purpose is to determine if something is open or closed. However, the device contains a lux sensor to detect brightness. This is a battery operated device, so data is reported at lower frequencies. The battery level of this device is reported and displayed nicely in the Indigo UI.
+
+***
+
+# Shelly Door/Window 2
+[Product Page](https://shelly.cloud/wifi-smart-home-automation-door-window-sensor/)
+
+![](https://shop-cdn-1.shelly.cloud/image/cache/catalog/shelly_door_window/s_door_x1-500x500.jpg)
+
+The Shelly Door/Window 2 is a Shelly Door/Window with upgraded internals for better power management and internal temperature monitoring.
 
 ***
 
