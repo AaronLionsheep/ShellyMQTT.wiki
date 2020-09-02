@@ -1,3 +1,4 @@
+- [Home](https://github.com/AaronLionsheep/ShellyMQTT/wiki)
 - [Getting Started](https://github.com/AaronLionsheep/ShellyMQTT/wiki/Getting-Started)
   - [MQTT Trigger Help](https://github.com/AaronLionsheep/ShellyMQTT/wiki/Recommended-Trigger-Configurations)
 - [How it Works](https://github.com/AaronLionsheep/ShellyMQTT/wiki/How-the-Plugin-Works)
