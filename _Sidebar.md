@@ -1,0 +1,5 @@
+- [Getting Started](https://github.com/AaronLionsheep/ShellyMQTT/wiki/Getting-Started)
+- Devices
+  - [API Overview](https://github.com/AaronLionsheep/ShellyMQTT/wiki/Device-API-Overview)
+  - [Discovery](https://github.com/AaronLionsheep/ShellyMQTT/wiki/Device-Discovery)
+  - [Management](https://github.com/AaronLionsheep/ShellyMQTT/wiki/Device-Management)
