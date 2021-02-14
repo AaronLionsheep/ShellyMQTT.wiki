@@ -3,7 +3,6 @@
   - [MQTT Trigger Help](https://github.com/AaronLionsheep/ShellyMQTT/wiki/Recommended-Trigger-Configurations)
 - [How it Works](https://github.com/AaronLionsheep/ShellyMQTT/wiki/How-the-Plugin-Works)
 - Devices
-  - [API Overview](https://github.com/AaronLionsheep/ShellyMQTT/wiki/Device-API-Overview)
   - [Supported Devices](https://github.com/AaronLionsheep/ShellyMQTT/wiki/Shelly-Model-Information)
   - [Discovery](https://github.com/AaronLionsheep/ShellyMQTT/wiki/Device-Discovery)
   - [Management](https://github.com/AaronLionsheep/ShellyMQTT/wiki/Device-Management)
