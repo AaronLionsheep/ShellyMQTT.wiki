@@ -5,7 +5,7 @@
 * [Shelly 4Pro](#shelly-4pro) (Needs physical validation)
 * [Shelly Dimmer/SL](#shelly-dimmersl)
 * [Shelly Door/Window](#shelly-doorwindow)
-* [Shelly Door/Window 2](#shelly-doorwindow-2) (Pending Support)
+* [Shelly Door/Window 2](#shelly-doorwindow-2)
 * [Shelly H&T](#shelly-ht)
 * [Shelly Flood](#shelly-flood)
 * [Shelly DS1820 Add-on](#shelly-ds1820-add-on)
@@ -17,8 +17,13 @@
 * [Shelly EM](#shelly-em)
 * [Shelly 3EM](#shelly-3em) (Needs physical validation)
 * [Shelly RGBW2](#shelly-rgbw2)
-* [Shelly Plug](#shelly-plug)
+* [Shelly Plug (US)](#shelly-plug)
 * [Shelly PlugS](#shelly-plugs)
+* [Shelly i3](#shelly-i3)
+* [Shelly Button1](#shelly-button1)
+* [Shelly Gas](#shelly-gas)
+* [Shelly Uni](#shelly-uni) (Support Pending)
+* [Shelly Motion](#shelly-motion) (Support Pending)
 
 ***
 
@@ -185,12 +190,13 @@ The Shelly RGBW2 is a small device the can power a 12 or 24 volt LED strip. This
 
 ***
 
-# Shelly Plug
+# Shelly Plug (US)
 [Product Page](https://shop.shelly.cloud/shelly-plug-wifi-smart-home-automation#71)
 
 ![](https://shop-cdn-1.shelly.cloud/image/cache/catalog/shelly_plug/shelly_plug_x1_white-500x500.jpg)
+![](https://shopusa.shelly.cloud/image/cache/catalog/shelly_plug_us/shelly_plug_us_x1-500x500.jpg)
 
-Description
+Plug-and-play device that can control and measure the power of a device.
 
 ***
 
@@ -199,4 +205,49 @@ Description
 
 ![](https://shop-cdn-1.shelly.cloud/image/cache/catalog/shelly_plugs/s_plug_s_x1-500x500.jpg)
 
-Description
+Plug-and-play device that can control and measure the power of a device.
+
+***
+
+# Shelly i3
+[Product Page](https://shop.shelly.cloud/shelly-i3-wifi-smart-home-automation#363)
+
+![](https://shop.shelly.cloud/image/cache/catalog/shelly_i3/shelly_i3_x1-500x500.jpg)
+
+3-input device.
+
+***
+
+# Shelly Button1
+[Product Page](https://shop.shelly.cloud/shelly-button1-wifi-smart-home-automation-2#438)
+
+![](https://shop.shelly.cloud/image/cache/catalog/shelly_button1/shelly_button1_white_x1-500x500.jpg)
+
+WiFi-operated action and scenes activation button.
+
+***
+
+# Shelly Gas
+[Product Page](https://shop.shelly.cloud/shelly-gas-cng-wifi-smart-home-automation#343)
+
+![](https://shop.shelly.cloud/image/cache/catalog/shelly_gas/shelly_gas_eu-500x500.jpg)
+
+WiFi-operated gas sensor with sound and light alarm. Variants include EU/US versions with Compressed Natural Gas (CNG) and Liquefied Petroleum Gas (LPG) detection.
+
+***
+
+# Shelly Uni
+[Product Page](https://shop.shelly.cloud/shelly-uni-wifi-smart-home-automation#394)
+
+![](https://shop.shelly.cloud/image/cache/catalog/shelly_uni/shelly_uni_x1-500x500.jpg)
+
+Shelly UNI is the smallest universal module that can make any old appliance smart! With this tiny, insulated chip, you can control any sensor and measure it, such as a liquid level sensor to measure the level of, or even automate the auto-filling system. No more waiting around in the morning for your coffee machine to heat its water and prepare your coffee! Just connect it to Shelly UNI and switch it on remotely as you please, or on a set schedule.
+
+***
+
+# Shelly Motion
+[Product Page](https://shop.shelly.cloud/shelly-motion-wifi-smart-home-automation)
+
+![](https://shop.shelly.cloud/image/cache/catalog/shelly_motion/shelly_motion-500x500.jpg)
+
+Always connected Wi-Fi Motion Sensor with over 1 year battery life, powered by Silicon Labs Wi-Fi IoT Solutions. Featuring a 6500 mAh rechargeable battery.
