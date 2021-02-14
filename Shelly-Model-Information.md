@@ -17,7 +17,7 @@
 * [Shelly EM](#shelly-em)
 * [Shelly 3EM](#shelly-3em) (Needs physical validation)
 * [Shelly RGBW2](#shelly-rgbw2)
-* [Shelly Plug (US)](#shelly-plug)
+* [Shelly Plug (US)](#shelly-plug-us)
 * [Shelly PlugS](#shelly-plugs)
 * [Shelly i3](#shelly-i3)
 * [Shelly Button1](#shelly-button1)
