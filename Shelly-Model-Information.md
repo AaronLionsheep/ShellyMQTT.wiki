@@ -1,29 +1,31 @@
-# Supported Devices
-* [Shelly 1](#shelly-1)
-* [Shelly 1PM](#shelly-1pm)
-* [Shelly 2.5](#shelly-25-relay)
-* [Shelly 4Pro](#shelly-4pro) (Needs physical validation)
-* [Shelly Dimmer/SL](#shelly-dimmersl)
-* [Shelly Door/Window](#shelly-doorwindow)
-* [Shelly Door/Window 2](#shelly-doorwindow-2)
-* [Shelly H&T](#shelly-ht)
-* [Shelly Flood](#shelly-flood)
-* [Shelly DS1820 Add-on](#shelly-ds1820-add-on)
-* [Shelly DHT22 Add-on](#shelly-dht22-add-on)
-* [Shelly Detached Switch Add-on](#shelly-detached-switch-add-on)
-* [Shelly Bulb](#shelly-bulb) (Needs physical validation)
-* [Shelly Bulb Vintage](#shelly-bulb-vintage)
-* [Shelly Bulb Duo](#shelly-bulb-duo)
-* [Shelly EM](#shelly-em)
-* [Shelly 3EM](#shelly-3em) (Needs physical validation)
-* [Shelly RGBW2](#shelly-rgbw2)
-* [Shelly Plug (US)](#shelly-plug-us)
-* [Shelly PlugS](#shelly-plugs)
-* [Shelly i3](#shelly-i3)
-* [Shelly Button1](#shelly-button1)
-* [Shelly Gas](#shelly-gas)
-* [Shelly Uni](#shelly-uni) (Support Pending)
-* [Shelly Motion](#shelly-motion) (Support Pending)
+# Device Support Matrix
+| Device | Supported | Supported Since | Notes |
+|--------|:---------:|-----------------|-------|
+|[Shelly 1](#shelly-1)|✅|v0.0.1||
+|[Shelly 1PM](#shelly-1pm)|✅|v0.0.1||
+|[Shelly 2.5](#shelly-25-relay)|✅|v0.0.1||
+|[Shelly 4Pro](#shelly-4pro)|✅|v0.0.10|Needs physical validation|
+|[Shelly Dimmer/SL](#shelly-dimmersl)|✅|v0.0.1||
+|[Shelly Door/Window](#shelly-doorwindow)|✅|v0.0.1||
+|[Shelly Door/Window 2](#shelly-doorwindow-2)|✅|v0.2.3||
+|[Shelly H&T](#shelly-ht)|✅|v0.0.1||
+|[Shelly Flood](#shelly-flood)|✅|v0.0.1||
+|[Shelly DS1820 Add-on](#shelly-ds1820-add-on)|✅|v0.0.6||
+|[Shelly DHT22 Add-on](#shelly-dht22-add-on)|✅|v0.0.6||
+|[Shelly Detached Switch Add-on](#shelly-detached-switch-add-on)|✅|v0.1.0||
+|[Shelly Bulb](#shelly-bulb)|✅|v0.0.6|Needs physical validation|
+|[Shelly Bulb Vintage](#shelly-bulb-vintage)|✅|v0.0.6||
+|[Shelly Bulb Duo](#shelly-bulb-duo)|✅|v0.0.4||
+|[Shelly EM](#shelly-em)|✅|v0.0.7||
+|[Shelly 3EM](#shelly-3em)|✅|v0.0.7|Needs physical validation|
+|[Shelly RGBW2](#shelly-rgbw2)|✅|v0.0.10||
+|[Shelly Plug (US)](#shelly-plug-us)|✅|v0.0.6||
+|[Shelly PlugS](#shelly-plugs)|✅|v0.0.6||
+|[Shelly i3](#shelly-i3)|✅|v0.2.2||
+|[Shelly Button1](#shelly-button1)|✅|v0.2.3||
+|[Shelly Gas](#shelly-gas)|✅|v0.3.0||
+|[Shelly Uni](#shelly-uni)|❌|N/A||
+|[Shelly Motion](#shelly-motion)|❌|N/A||
 
 ***
 
